@@ -23,15 +23,19 @@ We build and maintain software for clients ranging from local start-ups to inter
 
 ## How we work
 
-- **A new test has to be able to fail.** Before a fix ships we revert it and watch the test go red. One that passes either way documents nothing.
-- **Conventions are executable.** Where a rule matters — an endpoint that must paginate, an action that must be logged — CI fails on the violation, instead of hoping a reviewer notices.
-- **One lint script, run everywhere.** The same file runs on the laptop, in the commit hook and in CI, so "works on my machine" is not a category of problem.
-- **Claims carry their evidence.** "This is faster" comes with the before and after. "This was the cause" comes with the log line. "Probably" does not go in a pull request.
+**Most of our work starts in code we did not write.** Often the original team has moved on and the documentation went with them. Finding our way around an unfamiliar system quickly, and leaving it in a state the next person can work in, is the actual craft — not writing the greenfield parts.
+
+**You hear the inconvenient things early.** An estimate that no longer holds, a root cause that turns out to sit somewhere else entirely, a feature that is not worth building. Sooner and more plainly than is comfortable, because the alternative costs more later.
+
+**We build so you can take it back.** Conventions and the reasons behind decisions live in the repository, not in our heads. No proprietary framework, no dependency on us being available next year. Handover is a state the project is in, not an event at the end.
+
+**Quality is in the price, not on the invoice.** Tests, reviews and a working pipeline are part of building the thing. They are what makes the second year cost less than the first.
 
 ## Stack
 
-Ruby · Ruby on Rails · Python · FastAPI · TypeScript · React · Vue
-PostgreSQL · Docker · AWS · GitHub Actions
+Ruby · Rails · Python · FastAPI · TypeScript · React · Vue · PostgreSQL · Docker
+
+Deployed on Coolify, Hetzner, Heroku and Vercel. CI on GitHub Actions.
 
 ## Get in touch
 
