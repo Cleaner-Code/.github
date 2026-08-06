@@ -23,30 +23,15 @@ We build and maintain software for clients ranging from local start-ups to inter
 
 ## How we work
 
-Every project here follows the same rules, written down in the repository itself rather than passed on by word of mouth:
-
-- **Plan first, then code.** Anything touching more than one file starts with a plan that has been agreed.
-- **Tests that can actually fail.** A test that stays green without the fix does not count — we verify that by mutating the fix away and watching it go red.
-- **No drift between environments.** Local, CI and production behave identically. One lint script, one source of truth.
-- **Measure, don't assume.** Claims about performance, root causes or what the data says get evidence before they reach a pull request.
-- **No merge without an outside review.** Not even for a one-line change.
+- **A new test has to be able to fail.** Before a fix ships we revert it and watch the test go red. One that passes either way documents nothing.
+- **Conventions are executable.** Where a rule matters — an endpoint that must paginate, an action that must be logged — CI fails on the violation, instead of hoping a reviewer notices.
+- **One lint script, run everywhere.** The same file runs on the laptop, in the commit hook and in CI, so "works on my machine" is not a category of problem.
+- **Claims carry their evidence.** "This is faster" comes with the before and after. "This was the cause" comes with the log line. "Probably" does not go in a pull request.
 
 ## Stack
 
 Ruby · Ruby on Rails · Python · FastAPI · TypeScript · React · Vue
 PostgreSQL · Docker · AWS · GitHub Actions
-
-## Selected work
-
-A few examples; the full reference list lives on [cleanercode.de](https://www.cleanercode.de/):
-
-- **chocoBRAIN** — all-in-one marketing platform with CMS
-- **Chemical Repository Tracker & Downloader** — research data management
-- **Multicomponent Engineering Reporting** — reporting in an automotive context
-
-## About the repositories here
-
-Most of our work is under NDA and lives in private repositories. What is public here is mainly **forks and mirrored dependencies** we use or have adapted in client projects — for example [`zammad`](https://github.com/Cleaner-Code/zammad), [`chemotion_ELN`](https://github.com/Cleaner-Code/chemotion_ELN) and [`bagit`](https://github.com/Cleaner-Code/bagit). They are tooling, not a portfolio.
 
 ## Get in touch
 
