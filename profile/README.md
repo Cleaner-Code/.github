@@ -35,7 +35,7 @@ We build and maintain software for clients ranging from local start-ups to inter
 
 Ruby · Rails · Python · FastAPI · TypeScript · React · Vue · PostgreSQL · Docker
 
-Deployed on Coolify, Hetzner, Heroku and Vercel. CI on GitHub Actions.
+Deployed on Coolify, Hetzner, Heroku and Vercel. CI on GitHub Actions and GitLab CI.
 
 ## Get in touch
 
